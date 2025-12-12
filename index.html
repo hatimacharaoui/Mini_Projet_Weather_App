@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href="style.css" rel="stylesheet">
+    <title>Weather App</title>
+</head>
+<body>
+<div id="app_container" class="App">
+        <main>
+            <div class="header">
+                <button id="dark_mode">Night mode</button>
+            </div>
+            <div class="search-container">
+                <input type="text" placeholder="     Enter city name" class="search-bar" id="location_input">
+            </div>
+            <div class="column">
+            <section class="weather_image">
+            <img src="" id="weather_icon"/>
+            </section>
+            <section class="data-container">
+                <div class="weather-container">
+                    <div class="temperature" id="temperature_current"></div>
+                    <div class="weather" id="weather"></div>
+                </div>
+                <div class="location-container">
+                    <div class="location" id="location"></div>
+                </div>
+                <div class="weather-description">
+                    <div class="col">
+                        <img src="images/humidite.png">
+                        <div>
+                            <p class="humidity" id="humidity"></p>
+                            <p class="text">Humidity</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <img src="images/wind.png"/>
+                        <div>
+                            <p class="wind" id="wind"></p>
+                            <p class="text">Wind Speed</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            </div>
+        </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
